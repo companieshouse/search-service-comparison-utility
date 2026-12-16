@@ -1,0 +1,14 @@
+{
+  "details": [
+    {
+      "action": "compare",
+      "operation": "DOCUMENT_COUNT",
+      "query": null,
+      "size": 0,
+      "indexName": {
+        "blueIndexName": "alpha_search_20240518",
+        "greenIndexName": "alpha_search"
+      }
+    }
+  ]
+}
